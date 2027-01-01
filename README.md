@@ -6,7 +6,7 @@ Taiko no Tatsujin is a rhythm game about hitting a drum: red ドン on the face,
 
 **State of the game (checked 1 January 2027):** the arcade version is **ニジイロVer.2026**, updated on 16 December 2026; グリーンVer. and all older networked cabinets were shut down on 21 December 2026. The current home version is **Taiko no Tatsujin: Rhythm Festival** (Switch since 2023, PS5/Xbox/Steam since November 2024). There is no official mobile game — 太鼓の達人プラス closed in March 2024 and RHYTHM CONNECT in December 2024.
 
-**How to read this list.** `(JP)`, `(CN)` and `(KR)` mark Japanese-, Chinese- and Korean-language resources; unmarked entries are in English. Every link was checked with [`tools/linkcheck.sh`](tools/linkcheck.sh) on 1 January 2027. A few sites (Fandom, wikiwiki.jp, Moegirlpedia, Zenius, MuseScore) answer bots with `403` but load normally in a browser — they are marked `(bot-blocked)` and are worth the click.
+**How to read this list.** `(JP)`, `(CN)` and `(KR)` mark Japanese-, Chinese- and Korean-language resources; unmarked entries are in English. Every link was checked with [`tools/linkcheck.sh`](tools/linkcheck.sh) on 1 January 2027. A few sites (Fandom, wikiwiki.jp, Moegirlpedia, the Niconico and Pixiv encyclopedias, Zenius, MuseScore, Baidu Tieba) answer bots with `403` but load normally in a browser — they are marked `(bot-blocked)` and are worth the click.
 
 ## Contents
 
@@ -150,7 +150,7 @@ Taiko no Tatsujin is a rhythm game about hitting a drum: red ドン on the face,
 
 - [r/taikonotatsujin](https://www.reddit.com/r/taikonotatsujin/) - Main English-language hub: hardware advice, score posts and version news.
 - [r/rhythmgames](https://www.reddit.com/r/rhythmgames/) - Broader rhythm-game community where Taiko hardware and latency questions get practical answers.
-- [太鼓达人 (Baidu Tieba)](https://tieba.baidu.com/f?kw=%E5%A4%AA%E9%BC%93%E8%BE%BE%E4%BA%BA) - Main Chinese-language forum, covering cabinet questions and chart sharing (CN).
+- [太鼓达人 (Baidu Tieba)](https://tieba.baidu.com/f?kw=%E5%A4%AA%E9%BC%93%E8%BE%BE%E4%BA%BA) - Main Chinese-language forum, covering cabinet questions and chart sharing (CN) (bot-blocked).
 - [태고의달인 마이너 갤러리](https://gall.dcinside.com/mgallery/board/lists/?id=taiko) - DCInside's Taiko gallery, the centre of the Korean scene (KR).
 - [#太鼓の達人 on X](https://x.com/hashtag/太鼓の達人) - Highest-volume Japanese hashtag for clips, clears and event chatter (JP).
 - [#ドンだー on X](https://x.com/hashtag/ドンだー) - Where players who call themselves ドンだー post score screens and tournament results (JP).
